@@ -1,2 +1,2 @@
-# EcomWebsite
-Made for diligent india assesmnet 
+# Ecom
+Full-stack MERN e-commerce website.
